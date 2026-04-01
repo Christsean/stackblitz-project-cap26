@@ -1,18 +1,9 @@
+import { useState } from "react";
+
 function Header() {
-    return (
-      <header>
-        <h1>Your brand Name</h1>
-        <nav>
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Portfolio</a></li>
-            <li><a href="#">Contact</a></li>
-          </ul>
-        </nav>
-      </header>
-  
-    );
-  }
-  
-  export default Header;
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <header className="bg-gray-900 text-white px-6 py-4"></header>
+  )
+}
